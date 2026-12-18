@@ -1,0 +1,62 @@
+.auth-layout {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+	flex-direction: column;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(31, 155, 222, .16), transparent 32rem),
+    radial-gradient(circle at 85% 80%, rgba(14, 165, 233, .1), transparent 28rem),
+    var(--background);
+}
+
+.auth-actions {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2;
+}
+
+.auth-layout::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, .28), transparent 75%);
+  opacity: .32;
+}
+
+.auth-login-card {
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--border) 80%, var(--brand));
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  color: var(--text);
+  box-shadow: 0 24px 70px var(--shadow-color);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.auth-login-card .card-body { padding: clamp(1.4rem, 5vw, 2rem); }
+.auth-login-brand { display: flex; justify-content: center; margin-bottom: 1.25rem; }
+.auth-login-logo { display: block; width: min(220px, 72%); max-height: 78px; object-fit: contain; }
+.auth-login-card .card-title { padding: 1.5rem; color: var(--text); font-size: 1.45rem; font-weight: 750; letter-spacing: -.025em; text-align: center; }
+.auth-login-card .form-label { color: var(--text); font-size: .8rem; font-weight: 600; }
+.auth-login-card .form-control { min-height: 46px; border-radius: 11px; background-color: var(--input-bg); color: var(--text); }
+.auth-login-card .btn-primary { min-height: 44px; border-radius: 11px; font-weight: 700; }
+
+:root[data-theme="dark"] .auth-layout {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(31, 155, 222, .2), transparent 32rem),
+    radial-gradient(circle at 85% 80%, rgba(83, 186, 241, .08), transparent 28rem),
+    var(--background);
+}
+
+@media (max-width: 576px) {
+  .auth-layout { padding: 1rem !important; }
+  .auth-login-card .card-body { padding: 1.25rem; }
+}

@@ -1,0 +1,28 @@
+export default {
+	es: {
+		validationRequired: "Completa este campo.",
+		validationChecked: "Marca esta casilla para continuar.",
+		validationEmail: "Introduce un correo electrónico válido.",
+		validationUrl: "Introduce una URL válida.",
+		validationTooShort: "Usa al menos {minLength} caracteres. Actualmente tienes {length}.",
+		validationTooLong: "Usa como máximo {maxLength} caracteres.",
+		validationMin: "Introduce un valor mayor o igual a {min}.",
+		validationMax: "Introduce un valor menor o igual a {max}.",
+		validationStep: "Introduce un valor que respete el incremento permitido ({step}).",
+		validationPattern: "Introduce un valor con el formato solicitado.",
+		validationBadInput: "Introduce un número válido.",
+	},
+	en: {
+		validationRequired: "Complete this field.",
+		validationChecked: "Check this box to continue.",
+		validationEmail: "Enter a valid email address.",
+		validationUrl: "Enter a valid URL.",
+		validationTooShort: "Use at least {minLength} characters. You currently have {length}.",
+		validationTooLong: "Use no more than {maxLength} characters.",
+		validationMin: "Enter a value greater than or equal to {min}.",
+		validationMax: "Enter a value less than or equal to {max}.",
+		validationStep: "Enter a value that follows the allowed increment ({step}).",
+		validationPattern: "Enter a value in the requested format.",
+		validationBadInput: "Enter a valid number.",
+	},
+};

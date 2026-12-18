@@ -1,0 +1,309 @@
+
+.exception-container {
+	font-family: 'Arial', sans-serif;
+	background-color: var(--color-bg);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	text-align: center;
+	margin: 0 2rem
+}
+
+h1 {
+	font-size: 120px;
+	color: var(--color-primary);
+	margin-bottom: 20px;
+}
+
+h2 {
+	font-size: 24px;
+	margin-bottom: 20px;
+}
+
+p {
+	font-size: 16px;
+	margin-bottom: 30px;
+}
+
+.astronauta {
+	position: absolute;
+	width: 180px;
+	height: 180px;
+	top: 3rem;
+	right: 20rem;
+	z-index: 1;
+	background: url('https://lt.infoexpo.com.mx/al/public/resources/images/astronauta.png') no-repeat center;
+	background-size: contain;
+	animation: float 3s infinite ease-in-out;
+}
+
+.moon {
+	position: absolute;
+	top: 10%;
+	right: 10%;
+	width: 200px;
+	height: 200px;
+	background-color: #e0e0e0;
+	border-radius: 50%;
+	box-shadow: inset -15px -15px 30px #c0c0c0, inset 15px 15px 30px #ffffff;
+	z-index: 1;
+}
+
+.moon::before,
+.moon::after {
+	content: '';
+	position: absolute;
+	background-color: #b0b0b0;
+	border-radius: 50%;
+}
+
+.moon::before {
+	width: 50px;
+	height: 50px;
+	top: 30px;
+	left: 40px;
+	box-shadow: inset -5px -5px 10px #a0a0a0;
+}
+
+.moon::after {
+	width: 30px;
+	height: 30px;
+	bottom: 20px;
+	right: 30px;
+	box-shadow: inset -3px -3px 6px #a0a0a0;
+}
+
+@keyframes float {
+
+	0%,
+	100% {
+		transform: translateY(0);
+	}
+
+	50% {
+		transform: translateY(-20px);
+	}
+}
+
+.stars {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	top: 0;
+	left: 0;
+	z-index: 0;
+	overflow: hidden;
+}
+
+.stars span {
+	position: absolute;
+	display: block;
+	width: 0.25rem;
+	height:  0.25rem;;
+	background: var(--color-title);
+	opacity: 0.8;
+	border-radius: 50%;
+	animation: twinkle 3s infinite alternate;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+	background: none;
+	border: none;
+	font-weight: bold;
+}
+
+.window-code {
+	font-family: Arial, sans-serif;
+	color: #abb2bf;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-bottom: 1.5rem;
+}
+
+.window {
+	width: 80%;
+	max-width: 800px;
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.5);
+	text-align: left;
+}
+
+.navbar {
+	background-color: #21252b;
+	padding: 8px 16px;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.navbar .btn-code {
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	display: inline-block;
+}
+
+.navbar .btn-code.close {
+	background-color: #e06c75;
+}
+
+.navbar .btn-code.minimize {
+	background-color: #d19a66;
+}
+
+.navbar .btn-code.maximize {
+	background-color: #98c379;
+}
+
+.code-container {
+	background-color: #21252b;
+	padding: 20px;
+	font-family: "Fira Code", monospace;
+	font-size: 1rem;
+	line-height: 1.5;
+	color: #abb2bf;
+	overflow-x: auto;
+}
+
+.code-container .comment {
+	color: #5c6370;
+}
+
+.code-container .keyword {
+	color: #c678dd;
+	font-weight: bold;
+}
+
+.code-container .string {
+	color: #98c379;
+}
+
+.code-container .variable {
+	color: #e06c75;
+}
+
+.code-container .number {
+	color: #d19a66;
+}
+
+.keyword-sql {
+	color: #e06c75;
+	font-weight: bold;
+}
+
+@keyframes twinkle {
+	0% {
+		opacity: 0.3;
+	}
+
+	100% {
+		opacity: 1;
+	}
+}
+
+.stars span:nth-child(odd) {
+	animation-delay: 1s;
+}
+
+.stars span:nth-child(1) {
+	top: 10%;
+	left: 15%;
+}
+
+.stars span:nth-child(2) {
+	top: 30%;
+	left: 70%;
+}
+
+.stars span:nth-child(3) {
+	top: 50%;
+	left: 20%;
+}
+
+.stars span:nth-child(4) {
+	top: 70%;
+	left: 80%;
+}
+
+.stars span:nth-child(5) {
+	top: 85%;
+	left: 50%;
+}
+
+.stars span:nth-child(6) {
+	top: 15%;
+	left: 40%;
+}
+
+.stars span:nth-child(7) {
+	top: 60%;
+	left: 10%;
+}
+
+.stars span:nth-child(8) {
+	top: 40%;
+	left: 90%;
+}
+
+.stars span:nth-child(9) {
+	top: 80%;
+	left: 60%;
+}
+
+.stars span:nth-child(10) {
+	top: 25%;
+	left: 75%;
+}
+
+@media (max-width: 1081px) {
+	.moon {
+		width: 120px;
+		height: 120px;
+	}
+
+	.astronauta {
+		width: 95px;
+		height: 95px;
+		right: 15rem;
+	}
+
+	.moon::before {
+		width: 25px;
+		height: 25px;
+		left: 1rem;
+	}
+	
+	.moon::after {
+		width: 15px;
+		height: 15px;
+	}
+}
+
+@media (max-width: 599px) {
+	.moon {
+		width: 80px;
+		height: 80px;
+	}
+
+	.astronauta {
+		width: 80px;
+		height: 80px;
+		right: 8rem;
+	}
+
+	.moon::before {
+		top: 20px;
+		left: 0.5rem;
+	}
+	
+	.moon::after {
+		left: 3rem;
+	}
+}

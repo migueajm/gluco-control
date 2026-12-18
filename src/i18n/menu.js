@@ -1,0 +1,42 @@
+export default {
+	es: {
+		home: "Inicio",
+		navigation: "Navegación",
+		menuOperations: "Operación",
+		menuConfiguration: "Configuración",
+		logoutConfirmTitle: "Cerrar sesión",
+		logoutConfirmMessage: "¿Quieres cerrar tu sesión actual?",
+		logoutConfirmHint: "Tendrás que ingresar nuevamente con tu correo y contraseña.",
+		dashboard: "Panel",
+		profile: "Perfil",
+		settings: "Configuración",
+		notifications: "Notificaciones",
+		messages: "Mensajes",
+		meetings: "Citas",
+		users: "Usuarios",
+		exhibitors: "Expositores",
+		visitors: "Visitantes",
+		categories: "Categorías",
+		favorites: "Favoritos"
+	},
+	en: {
+		home: "Home",
+		navigation: "Navigation",
+		menuOperations: "Operations",
+		menuConfiguration: "Configuration",
+		logoutConfirmTitle: "Sign out",
+		logoutConfirmMessage: "Do you want to end your current session?",
+		logoutConfirmHint: "You will need to sign in again with your email and password.",
+		dashboard: "Dashboard",
+		profile: "Profile",
+		settings: "Settings",
+		notifications: "Notifications",
+		messages: "Messages",
+		meetings: "Meetings",
+		users: "Users",
+		exhibitors: "Exhibitors",
+		visitors: "Visitors",
+		categories: "Categories",
+		favorites: "Favorites"
+	}
+}
